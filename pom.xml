@@ -26,7 +26,7 @@
         <lombok.version>1.18.26</lombok.version>
         <logback.version>1.2.11</logback.version>
         <rocksdb.version>6.29.4</rocksdb.version>
-        <postgres.version>42.6.0</postgres.version>
+        <postgres.version>42.7.11</postgres.version>
         <kafka.json.version>7.2.2</kafka.json.version>
     </properties>
 
